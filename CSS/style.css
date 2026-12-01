@@ -59,3 +59,23 @@ body {
     min-height: 100vh;
 
 }
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 200px;
+    height: 30em;
+    background-color: gray;
+    color: white;
+    padding: 20px;
+    margin: 0;
+}
+
+.newchat {
+    display: block;
+    margin-bottom: 10px;
+    color: white;
+    text-decoration: none;
+    left: 10%;
+}
