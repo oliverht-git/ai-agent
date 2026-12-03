@@ -78,4 +78,15 @@ body {
     color: white;
     text-decoration: none;
     left: 5em;
+    position: fixed;
+    border: 2px solid white;
+    background-color: black;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 200px;
+
 }
